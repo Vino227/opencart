@@ -1,0 +1,17 @@
+<suite name="Suite">
+
+<test name="OpenCart Test">
+<parameter name="os" value="windows"/>
+<parameter name="browser" value="chrome"/>
+<!--  passing browser parameter to BaseClass ->Setup()  -->
+<groups>
+<run>
+<include name="master"/>
+</run>
+</groups>
+<classes>
+<class name="testcases.Registrationtest"/>
+<class name="testcases.Logintest"/>
+</classes>
+</test>
+</suite>
